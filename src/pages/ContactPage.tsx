@@ -1,4 +1,6 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
+
 import { motion } from "framer-motion";
 import { z } from "zod";
 import Header from "@/components/layout/Header";
@@ -7,8 +9,9 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
-import { useToast } from "@/hooks/use-toast";
+import { toast } from "sonner";
 import { Mail, Phone, MapPin, Clock, Send, Instagram, Facebook } from "lucide-react";
+
 
 const contactSchema = z.object({
   name: z.string().trim().min(2, "El nombre debe tener al menos 2 caracteres").max(100, "El nombre es muy largo"),
@@ -21,8 +24,8 @@ const contactSchema = z.object({
 type ContactFormData = z.infer<typeof contactSchema>;
 
 const ContactPage = () => {
-  const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+
   const [errors, setErrors] = useState<Partial<Record<keyof ContactFormData, string>>>({});
   const [formData, setFormData] = useState<ContactFormData>({
     name: "",
@@ -52,8 +55,7 @@ const ContactPage = () => {
       // Simulate form submission
       await new Promise((resolve) => setTimeout(resolve, 1000));
       
-      toast({
-        title: "¡Mensaje enviado!",
+      toast.success("¡Mensaje enviado!", {
         description: "Nos pondremos en contacto contigo pronto.",
       });
       
@@ -68,13 +70,12 @@ const ContactPage = () => {
         });
         setErrors(fieldErrors);
       } else {
-        toast({
-          title: "Error",
+        toast.error("Error", {
           description: "Hubo un problema al enviar el mensaje. Intentá de nuevo.",
-          variant: "destructive",
         });
       }
     } finally {
+
       setIsSubmitting(false);
     }
   };
@@ -329,10 +330,14 @@ const ContactPage = () => {
                   <h3 className="font-medium text-foreground mb-2">
                     ¿Tenés preguntas frecuentes?
                   </h3>
-                  <p className="text-sm text-muted-foreground">
+                  <p className="text-sm text-muted-foreground mb-4">
                     Consultá nuestra sección de preguntas frecuentes para respuestas rápidas sobre envíos, cambios y devoluciones.
                   </p>
+                  <Button variant="link" asChild className="p-0 h-auto text-primary">
+                    <Link to="/ayuda">Ir al centro de ayuda</Link>
+                  </Button>
                 </motion.div>
+
               </motion.div>
             </div>
           </div>

@@ -11,7 +11,9 @@ import NovedadesPage from "./pages/NovedadesPage";
 import SalePage from "./pages/SalePage";
 import AuthPage from "./pages/AuthPage";
 import ContactPage from "./pages/ContactPage";
+import FAQPage from "./pages/FAQPage";
 import CheckoutPage from "./pages/CheckoutPage";
+
 import OrderConfirmationPage from "./pages/OrderConfirmationPage";
 import NotFound from "./pages/NotFound";
 import { ChatBot } from "@/components/chat/ChatBot";
@@ -33,7 +35,9 @@ const App = () => (
             <Route path="/sale" element={<SalePage />} />
             <Route path="/auth" element={<AuthPage />} />
             <Route path="/contacto" element={<ContactPage />} />
+            <Route path="/ayuda" element={<FAQPage />} />
             <Route path="/checkout" element={<CheckoutPage />} />
+
             <Route path="/confirmacion" element={<OrderConfirmationPage />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />

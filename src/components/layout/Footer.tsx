@@ -4,11 +4,12 @@ import SizeGuideModal from "@/components/product/SizeGuideModal";
 
 const Footer = () => {
   const helpLinks = [
-    { label: "Preguntas frecuentes", href: "#" },
-    { label: "Envíos y entregas", href: "#" },
-    { label: "Cambios y devoluciones", href: "#" },
+    { label: "Preguntas frecuentes", href: "/ayuda#faq" },
+    { label: "Envíos y entregas", href: "/ayuda#envios" },
+    { label: "Cambios y devoluciones", href: "/ayuda#cambios" },
     { label: "Contacto", href: "/contacto" },
   ];
+
 
   return (
     <footer className="bg-muted text-foreground">
@@ -91,7 +92,7 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-border mt-12 pt-8 text-center text-sm text-muted-foreground">
-          <p>© 2024 Pretty Lady. Todos los derechos reservados.</p>
+          <p>© 2026 Pretty Lady. Todos los derechos reservados.</p>
         </div>
       </div>
     </footer>

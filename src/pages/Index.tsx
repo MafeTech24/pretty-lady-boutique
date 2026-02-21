@@ -3,7 +3,9 @@ import Footer from "@/components/layout/Footer";
 import HeroSection from "@/components/home/HeroSection";
 import CategoriesSection from "@/components/home/CategoriesSection";
 import FeaturedProducts from "@/components/home/FeaturedProducts";
+import CinematicVisuals from "@/components/home/CinematicVisuals";
 import PromoSection from "@/components/home/PromoSection";
+
 
 const Index = () => {
   return (
@@ -13,7 +15,9 @@ const Index = () => {
         <HeroSection />
         <CategoriesSection />
         <FeaturedProducts />
+        <CinematicVisuals />
         <PromoSection />
+
       </main>
       <Footer />
     </div>
