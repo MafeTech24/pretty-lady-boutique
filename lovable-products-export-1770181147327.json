@@ -1,0 +1,1982 @@
+{
+  "exported_at": "2026-02-04T04:59:07.326Z",
+  "source_db": "https://mrfbtziycnmudjzpcmbh.supabase.co",
+  "total_products": 29,
+  "products": [
+    {
+      "id": "bc4fe022-c63b-4b8a-a445-0dd65ad4d3b4",
+      "name": "Conjunto Encaje Romántico",
+      "description": "Hermoso conjunto de encaje con detalles delicados y terminaciones premium",
+      "price": 8900,
+      "stock": 100,
+      "category": "Conjuntos",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 15,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 12,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 5,
+          "talle": "100"
+        },
+        {
+          "color": "Rojo",
+          "stock": 8,
+          "talle": "85"
+        },
+        {
+          "color": "Rojo",
+          "stock": 10,
+          "talle": "90"
+        },
+        {
+          "color": "Rojo",
+          "stock": 6,
+          "talle": "95"
+        },
+        {
+          "color": "Rojo",
+          "stock": 4,
+          "talle": "100"
+        },
+        {
+          "color": "Rosa",
+          "stock": 9,
+          "talle": "85"
+        },
+        {
+          "color": "Rosa",
+          "stock": 11,
+          "talle": "90"
+        },
+        {
+          "color": "Rosa",
+          "stock": 7,
+          "talle": "95"
+        },
+        {
+          "color": "Rosa",
+          "stock": 5,
+          "talle": "100"
+        },
+        {
+          "color": "Azul",
+          "stock": 7,
+          "talle": "85"
+        },
+        {
+          "color": "Azul",
+          "stock": 9,
+          "talle": "90"
+        },
+        {
+          "color": "Azul",
+          "stock": 6,
+          "talle": "95"
+        },
+        {
+          "color": "Azul",
+          "stock": 3,
+          "talle": "100"
+        },
+        {
+          "color": "Nude",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Nude",
+          "stock": 12,
+          "talle": "90"
+        },
+        {
+          "color": "Nude",
+          "stock": 8,
+          "talle": "95"
+        },
+        {
+          "color": "Nude",
+          "stock": 6,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 8900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "conjunto-encaje-romantico"
+    },
+    {
+      "id": "b45c2c69-e585-4120-83d0-9edf16510392",
+      "name": "Conjunto Satén Elegante",
+      "description": "Conjunto de satén suave y elegante con acabado premium",
+      "price": 9500,
+      "stock": 80,
+      "category": "Conjuntos",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 6,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 4,
+          "talle": "100"
+        },
+        {
+          "color": "Champagne",
+          "stock": 6,
+          "talle": "85"
+        },
+        {
+          "color": "Champagne",
+          "stock": 8,
+          "talle": "90"
+        },
+        {
+          "color": "Champagne",
+          "stock": 5,
+          "talle": "95"
+        },
+        {
+          "color": "Champagne",
+          "stock": 3,
+          "talle": "100"
+        },
+        {
+          "color": "Rosa",
+          "stock": 7,
+          "talle": "85"
+        },
+        {
+          "color": "Rosa",
+          "stock": 9,
+          "talle": "90"
+        },
+        {
+          "color": "Rosa",
+          "stock": 6,
+          "talle": "95"
+        },
+        {
+          "color": "Rosa",
+          "stock": 4,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 9500,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "conjunto-saten-elegante"
+    },
+    {
+      "id": "62e73b5c-a3f0-4cc3-a6e8-455430de9f03",
+      "name": "Conjunto Algodón Comfort",
+      "description": "Conjunto cómodo de algodón para uso diario",
+      "price": 6500,
+      "stock": 120,
+      "category": "Conjuntos",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 18,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 15,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 15,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 12,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 6,
+          "talle": "100"
+        },
+        {
+          "color": "Gris",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Gris",
+          "stock": 12,
+          "talle": "90"
+        },
+        {
+          "color": "Gris",
+          "stock": 8,
+          "talle": "95"
+        },
+        {
+          "color": "Gris",
+          "stock": 5,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 6500,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "conjunto-algodon-comfort"
+    },
+    {
+      "id": "20564641-0b61-4a10-91ac-fc71b5553d92",
+      "name": "Body Encaje Blanco",
+      "description": "Body de encaje delicado con escote profundo",
+      "price": 7900,
+      "stock": 60,
+      "category": "Lencería Sexy",
+      "variants": [
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 7,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 5,
+          "talle": "100"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "100"
+        },
+        {
+          "color": "Rojo",
+          "stock": 6,
+          "talle": "85"
+        },
+        {
+          "color": "Rojo",
+          "stock": 8,
+          "talle": "90"
+        },
+        {
+          "color": "Rojo",
+          "stock": 5,
+          "talle": "95"
+        },
+        {
+          "color": "Rojo",
+          "stock": 3,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 7900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "body-encaje-blanco"
+    },
+    {
+      "id": "55c87a8f-1c02-4098-9d58-38334ef81eb3",
+      "name": "Corpiño Push Up Encaje",
+      "description": "Corpiño con realce y encaje delicado",
+      "price": 5900,
+      "stock": 90,
+      "category": "Corpiños",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 14,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 11,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 11,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 9,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 7,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 4,
+          "talle": "100"
+        },
+        {
+          "color": "Nude",
+          "stock": 9,
+          "talle": "85"
+        },
+        {
+          "color": "Nude",
+          "stock": 11,
+          "talle": "90"
+        },
+        {
+          "color": "Nude",
+          "stock": 7,
+          "talle": "95"
+        },
+        {
+          "color": "Nude",
+          "stock": 5,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 5900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "corpino-push-up-encaje"
+    },
+    {
+      "id": "98f7db58-d308-4cba-a4d2-eb17583625ff",
+      "name": "Corpiño Deportivo Seamless",
+      "description": "Corpiño sin costuras ideal para deporte y comodidad",
+      "price": 4500,
+      "stock": 100,
+      "category": "Corpiños",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 16,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 13,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 13,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 11,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 9,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 6,
+          "talle": "100"
+        },
+        {
+          "color": "Gris",
+          "stock": 8,
+          "talle": "85"
+        },
+        {
+          "color": "Gris",
+          "stock": 10,
+          "talle": "90"
+        },
+        {
+          "color": "Gris",
+          "stock": 7,
+          "talle": "95"
+        },
+        {
+          "color": "Gris",
+          "stock": 4,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 4500,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "corpino-deportivo-seamless"
+    },
+    {
+      "id": "b87aeeae-b16c-4565-9f1d-cbcbda6e7aec",
+      "name": "Bralette Encaje Rosa",
+      "description": "Bralette de encaje delicado sin aro",
+      "price": 4900,
+      "stock": 75,
+      "category": "Corpiños",
+      "variants": [
+        {
+          "color": "Rosa",
+          "stock": 9,
+          "talle": "85"
+        },
+        {
+          "color": "Rosa",
+          "stock": 12,
+          "talle": "90"
+        },
+        {
+          "color": "Rosa",
+          "stock": 8,
+          "talle": "95"
+        },
+        {
+          "color": "Rosa",
+          "stock": 5,
+          "talle": "100"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 13,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 7,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 4,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 4900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "bralette-encaje-rosa"
+    },
+    {
+      "id": "a6076e65-de60-4c82-98b0-3ec86de3fdac",
+      "name": "Tanga Encaje Brasilera",
+      "description": "Tanga brasilera de encaje con terminaciones delicadas",
+      "price": 2900,
+      "stock": 150,
+      "category": "Bombachas",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 15,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 20,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 17,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 17,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 15,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 12,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "100"
+        },
+        {
+          "color": "Rojo",
+          "stock": 12,
+          "talle": "85"
+        },
+        {
+          "color": "Rojo",
+          "stock": 15,
+          "talle": "90"
+        },
+        {
+          "color": "Rojo",
+          "stock": 10,
+          "talle": "95"
+        },
+        {
+          "color": "Rojo",
+          "stock": 7,
+          "talle": "100"
+        },
+        {
+          "color": "Nude",
+          "stock": 14,
+          "talle": "85"
+        },
+        {
+          "color": "Nude",
+          "stock": 17,
+          "talle": "90"
+        },
+        {
+          "color": "Nude",
+          "stock": 12,
+          "talle": "95"
+        },
+        {
+          "color": "Nude",
+          "stock": 9,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 2900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "tanga-encaje-brasilera"
+    },
+    {
+      "id": "5296c278-635d-4c39-bde1-16929bd785ae",
+      "name": "Colaless Microfibra",
+      "description": "Colaless de microfibra ultra suave",
+      "price": 2200,
+      "stock": 180,
+      "category": "Bombachas",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 20,
+          "talle": "85"
+        },
+        {
+          "color": "Negro",
+          "stock": 25,
+          "talle": "90"
+        },
+        {
+          "color": "Negro",
+          "stock": 22,
+          "talle": "95"
+        },
+        {
+          "color": "Negro",
+          "stock": 15,
+          "talle": "100"
+        },
+        {
+          "color": "Blanco",
+          "stock": 22,
+          "talle": "85"
+        },
+        {
+          "color": "Blanco",
+          "stock": 20,
+          "talle": "90"
+        },
+        {
+          "color": "Blanco",
+          "stock": 18,
+          "talle": "95"
+        },
+        {
+          "color": "Blanco",
+          "stock": 12,
+          "talle": "100"
+        },
+        {
+          "color": "Nude",
+          "stock": 18,
+          "talle": "85"
+        },
+        {
+          "color": "Nude",
+          "stock": 22,
+          "talle": "90"
+        },
+        {
+          "color": "Nude",
+          "stock": 16,
+          "talle": "95"
+        },
+        {
+          "color": "Nude",
+          "stock": 12,
+          "talle": "100"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 2200,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "colaless-microfibra"
+    },
+    {
+      "id": "30af6566-ca18-48bf-a2cc-04c5e6be6053",
+      "name": "Pijama Satén Dos Piezas",
+      "description": "Pijama de satén elegante con camisa y pantalón",
+      "price": 12900,
+      "stock": 60,
+      "category": "Pijamas",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "XL"
+        },
+        {
+          "color": "Blanco",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Blanco",
+          "stock": 6,
+          "talle": "M"
+        },
+        {
+          "color": "Blanco",
+          "stock": 5,
+          "talle": "L"
+        },
+        {
+          "color": "Blanco",
+          "stock": 3,
+          "talle": "XL"
+        },
+        {
+          "color": "Rosa",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Rosa",
+          "stock": 7,
+          "talle": "M"
+        },
+        {
+          "color": "Rosa",
+          "stock": 5,
+          "talle": "L"
+        },
+        {
+          "color": "Rosa",
+          "stock": 3,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 12900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "pijama-saten-dos-piezas"
+    },
+    {
+      "id": "b9b97dcf-8157-4fbd-9d54-7f90d6ed140a",
+      "name": "Pantalón Wide Leg Negro",
+      "description": "Pantalón de pierna ancha con pinzas",
+      "price": 10900,
+      "stock": 60,
+      "category": "Pantalones",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "XL"
+        },
+        {
+          "color": "Beige",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Beige",
+          "stock": 9,
+          "talle": "M"
+        },
+        {
+          "color": "Beige",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Beige",
+          "stock": 5,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 10900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800",
+      "slug": "pantalon-wide-leg-negro"
+    },
+    {
+      "id": "5a2f5534-3ad1-463a-9f20-99a00cd0b507",
+      "name": "Kimono Seda Rose",
+      "description": "Kimono de seda con terminaciones elegantes",
+      "price": 8900,
+      "stock": 45,
+      "category": "Pijamas",
+      "variants": [
+        {
+          "color": "Rose",
+          "stock": 5,
+          "talle": "S"
+        },
+        {
+          "color": "Rose",
+          "stock": 7,
+          "talle": "M"
+        },
+        {
+          "color": "Rose",
+          "stock": 6,
+          "talle": "L"
+        },
+        {
+          "color": "Rose",
+          "stock": 4,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "XL"
+        },
+        {
+          "color": "Champagne",
+          "stock": 4,
+          "talle": "S"
+        },
+        {
+          "color": "Champagne",
+          "stock": 6,
+          "talle": "M"
+        },
+        {
+          "color": "Champagne",
+          "stock": 5,
+          "talle": "L"
+        },
+        {
+          "color": "Champagne",
+          "stock": 3,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 8900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1583837860265-1e2e8f7e7a3e?w=800",
+      "slug": "kimono-seda-rose"
+    },
+    {
+      "id": "6c5a3a63-e05c-4e10-b0e9-9e0cdde273d7",
+      "name": "Vestido Floral Verano",
+      "description": "Vestido midi con estampado floral romántico",
+      "price": 15900,
+      "stock": 50,
+      "category": "Vestidos",
+      "variants": [
+        {
+          "color": "Floral Rosa",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Floral Rosa",
+          "stock": 8,
+          "talle": "M"
+        },
+        {
+          "color": "Floral Rosa",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Floral Rosa",
+          "stock": 4,
+          "talle": "XL"
+        },
+        {
+          "color": "Floral Azul",
+          "stock": 5,
+          "talle": "S"
+        },
+        {
+          "color": "Floral Azul",
+          "stock": 7,
+          "talle": "M"
+        },
+        {
+          "color": "Floral Azul",
+          "stock": 6,
+          "talle": "L"
+        },
+        {
+          "color": "Floral Azul",
+          "stock": 3,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 15900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800",
+      "slug": "vestido-floral-verano"
+    },
+    {
+      "id": "38088782-94eb-417f-a2e6-63f042e9b379",
+      "name": "Vestido Cocktail Negro",
+      "description": "Vestido de cocktail elegante con escote en V",
+      "price": 18900,
+      "stock": 40,
+      "category": "Vestidos",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 4,
+          "talle": "XL"
+        },
+        {
+          "color": "Azul Marino",
+          "stock": 4,
+          "talle": "S"
+        },
+        {
+          "color": "Azul Marino",
+          "stock": 6,
+          "talle": "M"
+        },
+        {
+          "color": "Azul Marino",
+          "stock": 5,
+          "talle": "L"
+        },
+        {
+          "color": "Azul Marino",
+          "stock": 3,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 18900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800",
+      "slug": "vestido-cocktail-negro"
+    },
+    {
+      "id": "ac484307-a73c-47c5-af12-0351a76f5b8f",
+      "name": "Vestido Wrap Rose",
+      "description": "Vestido cruzado con lazo lateral",
+      "price": 13900,
+      "stock": 55,
+      "category": "Vestidos",
+      "variants": [
+        {
+          "color": "Rose",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Rose",
+          "stock": 9,
+          "talle": "M"
+        },
+        {
+          "color": "Rose",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Rose",
+          "stock": 5,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 4,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 13900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=800",
+      "slug": "vestido-wrap-rose"
+    },
+    {
+      "id": "d3a6c8ae-e03a-431b-b7e2-04844eccb60e",
+      "name": "Vestido Lencero Rosa",
+      "description": "Vestido estilo lencero con tiritas ajustables",
+      "price": 11900,
+      "stock": 60,
+      "category": "Vestidos",
+      "variants": [
+        {
+          "color": "Rosa",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Rosa",
+          "stock": 10,
+          "talle": "M"
+        },
+        {
+          "color": "Rosa",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Rosa",
+          "stock": 6,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 11900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=800",
+      "slug": "vestido-lencero-rosa"
+    },
+    {
+      "id": "ad6ee77c-3cc7-4b2c-a526-918cedde0248",
+      "name": "Falda Midi Plisada",
+      "description": "Falda midi plisada con cintura alta",
+      "price": 8900,
+      "stock": 70,
+      "category": "Faldas",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 12,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "XL"
+        },
+        {
+          "color": "Beige",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Beige",
+          "stock": 10,
+          "talle": "M"
+        },
+        {
+          "color": "Beige",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Beige",
+          "stock": 6,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 8900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800",
+      "slug": "falda-midi-plisada"
+    },
+    {
+      "id": "5b9ba620-e104-4373-b0a9-f5125dba02f6",
+      "name": "Falda Lápiz Negra",
+      "description": "Falda lápiz clásica de tiro alto",
+      "price": 7900,
+      "stock": 65,
+      "category": "Faldas",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 11,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "XL"
+        },
+        {
+          "color": "Gris",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Gris",
+          "stock": 9,
+          "talle": "M"
+        },
+        {
+          "color": "Gris",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Gris",
+          "stock": 5,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 7900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800",
+      "slug": "falda-lapiz-negra"
+    },
+    {
+      "id": "5768d12d-3af1-46e1-acb5-fb2d7c5a7145",
+      "name": "Falda Línea A Crema",
+      "description": "Falda línea A con bolsillos laterales",
+      "price": 8500,
+      "stock": 60,
+      "category": "Faldas",
+      "variants": [
+        {
+          "color": "Crema",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Crema",
+          "stock": 10,
+          "talle": "M"
+        },
+        {
+          "color": "Crema",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Crema",
+          "stock": 5,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 4,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 8500,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=800",
+      "slug": "falda-linea-a-crema"
+    },
+    {
+      "id": "13f581e7-05a0-4129-87d3-1b5a1d062b1c",
+      "name": "Pantalón Palazzo Negro",
+      "description": "Pantalón palazzo de tiro alto con caída fluida",
+      "price": 11900,
+      "stock": 55,
+      "category": "Pantalones",
+      "variants": [
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "XL"
+        },
+        {
+          "color": "Blanco",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "M"
+        },
+        {
+          "color": "Blanco",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Blanco",
+          "stock": 4,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 11900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800",
+      "slug": "pantalon-palazzo-negro"
+    },
+    {
+      "id": "8ccb2796-5868-4b2b-b902-abb5e2961401",
+      "name": "Pantalón Cigarette Crema",
+      "description": "Pantalón cigarette con corte recto",
+      "price": 9900,
+      "stock": 65,
+      "category": "Pantalones",
+      "variants": [
+        {
+          "color": "Crema",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Crema",
+          "stock": 11,
+          "talle": "M"
+        },
+        {
+          "color": "Crema",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Crema",
+          "stock": 6,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 10,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 9900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800",
+      "slug": "pantalon-cigarette-crema"
+    },
+    {
+      "id": "2b98b0cb-95f9-42f3-b826-8a068315168c",
+      "name": "Jean Mom Fit",
+      "description": "Jean mom fit de tiro alto con rotura sutil",
+      "price": 12900,
+      "stock": 70,
+      "category": "Pantalones",
+      "variants": [
+        {
+          "color": "Azul Claro",
+          "stock": 9,
+          "talle": "S"
+        },
+        {
+          "color": "Azul Claro",
+          "stock": 12,
+          "talle": "M"
+        },
+        {
+          "color": "Azul Claro",
+          "stock": 10,
+          "talle": "L"
+        },
+        {
+          "color": "Azul Claro",
+          "stock": 7,
+          "talle": "XL"
+        },
+        {
+          "color": "Azul Oscuro",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Azul Oscuro",
+          "stock": 11,
+          "talle": "M"
+        },
+        {
+          "color": "Azul Oscuro",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Azul Oscuro",
+          "stock": 6,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 12900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800",
+      "slug": "jean-mom-fit"
+    },
+    {
+      "id": "c76dbb89-789d-4e4b-8255-fca4f804d1ad",
+      "name": "Blusa Elegante Satén",
+      "description": "Blusa de satén con escote en V",
+      "price": 7900,
+      "stock": 75,
+      "category": "Blusas",
+      "variants": [
+        {
+          "color": "Blanco",
+          "stock": 9,
+          "talle": "S"
+        },
+        {
+          "color": "Blanco",
+          "stock": 12,
+          "talle": "M"
+        },
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "L"
+        },
+        {
+          "color": "Blanco",
+          "stock": 7,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 11,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 9,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1564257577-a6e1c2b8e0f7?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 7900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1564257577-a6e1c2b8e0f7?w=800",
+      "slug": "blusa-elegante-saten"
+    },
+    {
+      "id": "790858e3-db4d-4bc8-97e2-28e1fcdd3912",
+      "name": "Blusa Mangas Globo",
+      "description": "Blusa romántica con mangas globo",
+      "price": 6900,
+      "stock": 80,
+      "category": "Blusas",
+      "variants": [
+        {
+          "color": "Blanco",
+          "stock": 10,
+          "talle": "S"
+        },
+        {
+          "color": "Blanco",
+          "stock": 13,
+          "talle": "M"
+        },
+        {
+          "color": "Blanco",
+          "stock": 11,
+          "talle": "L"
+        },
+        {
+          "color": "Blanco",
+          "stock": 8,
+          "talle": "XL"
+        },
+        {
+          "color": "Rosa",
+          "stock": 9,
+          "talle": "S"
+        },
+        {
+          "color": "Rosa",
+          "stock": 12,
+          "talle": "M"
+        },
+        {
+          "color": "Rosa",
+          "stock": 10,
+          "talle": "L"
+        },
+        {
+          "color": "Rosa",
+          "stock": 7,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1564257577-a6e1c2b8e0f7?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 6900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1564257577-a6e1c2b8e0f7?w=800",
+      "slug": "blusa-mangas-globo"
+    },
+    {
+      "id": "40dd522d-0b02-4962-bf3e-8d538f1a52eb",
+      "name": "Blusa Crop Lino",
+      "description": "Blusa crop de lino con botones frontales",
+      "price": 5900,
+      "stock": 85,
+      "category": "Blusas",
+      "variants": [
+        {
+          "color": "Blanco",
+          "stock": 11,
+          "talle": "S"
+        },
+        {
+          "color": "Blanco",
+          "stock": 14,
+          "talle": "M"
+        },
+        {
+          "color": "Blanco",
+          "stock": 12,
+          "talle": "L"
+        },
+        {
+          "color": "Blanco",
+          "stock": 9,
+          "talle": "XL"
+        },
+        {
+          "color": "Beige",
+          "stock": 10,
+          "talle": "S"
+        },
+        {
+          "color": "Beige",
+          "stock": 13,
+          "talle": "M"
+        },
+        {
+          "color": "Beige",
+          "stock": 11,
+          "talle": "L"
+        },
+        {
+          "color": "Beige",
+          "stock": 8,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1564257577-a6e1c2b8e0f7?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 5900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1564257577-a6e1c2b8e0f7?w=800",
+      "slug": "blusa-crop-lino"
+    },
+    {
+      "id": "240ab9ad-fdf7-44a9-82fc-5de9dba0d72f",
+      "name": "Blazer Oversize Lino",
+      "description": "Blazer oversize de lino con solapas",
+      "price": 16900,
+      "stock": 40,
+      "category": "Sacos",
+      "variants": [
+        {
+          "color": "Beige",
+          "stock": 5,
+          "talle": "S"
+        },
+        {
+          "color": "Beige",
+          "stock": 7,
+          "talle": "M"
+        },
+        {
+          "color": "Beige",
+          "stock": 6,
+          "talle": "L"
+        },
+        {
+          "color": "Beige",
+          "stock": 4,
+          "talle": "XL"
+        },
+        {
+          "color": "Negro",
+          "stock": 6,
+          "talle": "S"
+        },
+        {
+          "color": "Negro",
+          "stock": 8,
+          "talle": "M"
+        },
+        {
+          "color": "Negro",
+          "stock": 7,
+          "talle": "L"
+        },
+        {
+          "color": "Negro",
+          "stock": 5,
+          "talle": "XL"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 16900,
+      "is_active": true,
+      "is_featured": true,
+      "image_url": "https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=800",
+      "slug": "blazer-oversize-lino"
+    },
+    {
+      "id": "4adbd36b-c98a-460b-a042-9f49a79840ed",
+      "name": "Collar Perla Dorado",
+      "description": "Collar de perlas con detalles dorados",
+      "price": 3900,
+      "stock": 100,
+      "category": "Accesorios",
+      "variants": [
+        {
+          "color": "Dorado",
+          "stock": 25,
+          "talle": "Único"
+        },
+        {
+          "color": "Plateado",
+          "stock": 20,
+          "talle": "Único"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 3900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800",
+      "slug": "collar-perla-dorado"
+    },
+    {
+      "id": "f877c653-7e19-4d03-9b17-33e042b89642",
+      "name": "Aros Argolla Dorados",
+      "description": "Aros de argolla grandes con baño de oro",
+      "price": 2900,
+      "stock": 120,
+      "category": "Accesorios",
+      "variants": [
+        {
+          "color": "Dorado",
+          "stock": 30,
+          "talle": "Único"
+        },
+        {
+          "color": "Plateado",
+          "stock": 25,
+          "talle": "Único"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 2900,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=800",
+      "slug": "aros-argolla-dorados"
+    },
+    {
+      "id": "807df8e6-fc34-4f18-93cc-8843b042fc4c",
+      "name": "Pañuelo Seda Rose",
+      "description": "Pañuelo de seda con estampado elegante",
+      "price": 3500,
+      "stock": 90,
+      "category": "Accesorios",
+      "variants": [
+        {
+          "color": "Rose",
+          "stock": 22,
+          "talle": "Único"
+        },
+        {
+          "color": "Azul",
+          "stock": 18,
+          "talle": "Único"
+        },
+        {
+          "color": "Beige",
+          "stock": 20,
+          "talle": "Único"
+        }
+      ],
+      "images": [
+        "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=800"
+      ],
+      "measure_table_url": null,
+      "created_at": "2026-02-04T00:56:26.221571+00:00",
+      "base_price": 3500,
+      "is_active": true,
+      "is_featured": false,
+      "image_url": "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=800",
+      "slug": "panuelo-seda-rose"
+    }
+  ]
+}
